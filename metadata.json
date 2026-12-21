@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Loom Cleaning Co.",
+  "description": "Residential and commercial cleaning services with transparent pricing, checklist-driven standards, and plant-derived supply options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
