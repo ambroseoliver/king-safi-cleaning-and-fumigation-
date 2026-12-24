@@ -3,11 +3,11 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { MessageCircle } from 'lucide-react';
 import { BackToTopButton } from './components/UI';
 import { CookieBanner } from './components/CookieBanner';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
+import { WhatsAppIcon } from './components/WhatsAppIcon';
 import { getArticleBySlug } from './data/blog';
 import { getServiceBySlug } from './data/services';
 import { CookieConsentProvider } from './lib/cookieConsent';
@@ -105,7 +105,7 @@ function AppShell() {
         aria-label="Enquire with Kinga Safi on WhatsApp"
         className="fixed bottom-5 left-5 z-30 inline-flex min-h-12 items-center gap-2 rounded-full bg-[#0F5257] px-4 py-3 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-[#0B3E42]"
       >
-        <MessageCircle className="h-5 w-5" aria-hidden="true" />
+        <WhatsAppIcon className="h-5 w-5" aria-hidden="true" />
         <span className="hidden sm:inline">WhatsApp Kinga Safi</span>
       </a>
       <BackToTopButton />

@@ -1,6 +1,7 @@
-import { Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { Mail, MapPin, Phone } from 'lucide-react';
 import type { FormEvent } from 'react';
 import { Breadcrumbs } from '../components/UI';
+import { WhatsAppIcon } from '../components/WhatsAppIcon';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { Link } from '../lib/router';
 import { buildBreadcrumbSchema, PageMeta } from '../lib/seo';
@@ -89,7 +90,7 @@ export function ContactPage() {
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <MessageCircle className="mt-0.5 h-5 w-5 shrink-0 text-[#0F5257]" aria-hidden="true" />
+                  <WhatsAppIcon className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
                   <div>
                     <p className="text-xs font-medium text-[#5C6B73]">WhatsApp</p>
                     <a
@@ -225,7 +226,7 @@ export function ContactPage() {
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[#0F5257] px-6 py-3 text-sm font-semibold text-white hover:bg-[#0B3E42]"
               >
                 Continue to WhatsApp
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
               </button>
             </form>
           </div>

@@ -1,5 +1,6 @@
-import { ArrowRight, Check, Mail, MessageCircle, Pause, Phone, Play } from 'lucide-react';
+import { ArrowRight, Check, Mail, Pause, Phone, Play } from 'lucide-react';
 import { useRef, useState } from 'react';
+import { WhatsAppIcon } from '../components/WhatsAppIcon';
 import { CLEANING_SERVICES } from '../data/services';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { Link } from '../lib/router';
@@ -78,7 +79,7 @@ export function HomePage() {
                 rel="noopener noreferrer"
                 className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg border border-[#C3CECB] px-5 py-3 text-sm font-semibold text-[#111E22] transition-colors hover:border-[#0F5257] hover:text-[#0F5257]"
               >
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
                 WhatsApp us
               </a>
             </div>
@@ -274,7 +275,7 @@ export function HomePage() {
               rel="noopener noreferrer"
               className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-lg bg-white px-5 py-2.5 text-sm font-semibold text-[#111E22] transition-colors hover:bg-[#F1F4F3]"
             >
-              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
               Start a WhatsApp enquiry
             </a>
           </div>

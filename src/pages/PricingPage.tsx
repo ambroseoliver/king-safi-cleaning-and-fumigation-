@@ -1,6 +1,7 @@
-import { MessageCircle, Phone } from 'lucide-react';
+import { Phone } from 'lucide-react';
 import { useMemo, useState, type FormEvent } from 'react';
 import { Breadcrumbs } from '../components/UI';
+import { WhatsAppIcon } from '../components/WhatsAppIcon';
 import { CLEANING_SERVICES } from '../data/services';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { Link, useRouter } from '../lib/router';
@@ -93,7 +94,7 @@ export function PricingPage() {
                   rel="noopener noreferrer"
                   className="flex min-h-11 items-center justify-center gap-2 rounded-lg bg-[#0F5257] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#0B3E42]"
                 >
-                  <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                  <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
                   Open WhatsApp
                 </a>
                 <a
@@ -268,7 +269,7 @@ export function PricingPage() {
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-[#0F5257] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#0B3E42]"
               >
                 Continue to WhatsApp
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
               </button>
             </form>
           </div>
