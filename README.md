@@ -1,6 +1,6 @@
-# King Safi Cleaning and Fumigation
+# Kinga Safi Cleaning and Fumigation
 
-King Safi Cleaning and Fumigation is a professional website for King Safi Services Limited in Kenya. It helps customers learn about cleaning and fumigation services, explore suitable options, and prepare enquiries or quote requests by phone, email, or WhatsApp.
+Kinga Safi Cleaning and Fumigation is a professional website for Kinga Safi Services Limited in Kenya. It helps customers learn about cleaning and fumigation services, explore suitable options, and prepare enquiries or quote requests by phone, email, or WhatsApp.
 
 Built with React and TypeScript, the project combines a responsive customer-facing experience with an Express server, practical form protection, SEO support, and accessible navigation.
 
@@ -80,8 +80,8 @@ The source identifies as Apache License 2.0 in `src/App.tsx`. Please review the 
 
 ## Acknowledgments
 
-The project is developed for King Safi Cleaning and Fumigation, with thanks to the team and customers who contribute real service knowledge. It also uses React, Express, Vite, Tailwind CSS, TypeScript, and Lucide icons.
+The project is developed for Kinga Safi Cleaning and Fumigation, with thanks to the team and customers who contribute real service knowledge. It also uses React, Express, Vite, Tailwind CSS, TypeScript, and Lucide icons.
 
 ## Feedback
 
-Questions, bug reports, and improvement suggestions are welcome through the [issue tracker](https://github.com/ambroseoliver/king-safi-cleaning-and-fumigation-/issues). For current King Safi services or quotes, contact the team through the website, phone, email, or WhatsApp.
+Questions, bug reports, and improvement suggestions are welcome through the [issue tracker](https://github.com/ambroseoliver/king-safi-cleaning-and-fumigation-/issues). For current Kinga Safi services or quotes, contact the team through the website, phone, email, or WhatsApp.
