@@ -73,6 +73,6 @@ export const FAQ_ITEMS: FAQItem[] = [
     id: 'faq-phone',
     category: 'Contact',
     question: 'How else can I contact Kinga Safi?',
-    answer: 'Call 0736 655 462 or email ingasafiserviceslimited@gmail.com. You can also use the WhatsApp link on the website.',
+    answer: 'Call 0736 655 462 or email kingasafiserviceslimited@gmail.com. You can also use the WhatsApp link on the website.',
   },
 ];

@@ -76,7 +76,9 @@ export function HomePage() {
                 {SITE_CONFIG.phoneDisplay}
               </a>
               <a
-                href={`mailto:${SITE_CONFIG.email}`}
+                href={SITE_CONFIG.emailComposeHref}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 font-medium hover:text-[#0F5257]"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />
@@ -222,7 +224,9 @@ export function HomePage() {
                 Call {SITE_CONFIG.phoneDisplay}
               </a>
               <a
-                href={`mailto:${SITE_CONFIG.email}`}
+                href={SITE_CONFIG.emailComposeHref}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-[#C3CECB] px-4 py-2 text-sm font-semibold text-[#111E22] hover:border-[#0F5257] hover:text-[#0F5257]"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />

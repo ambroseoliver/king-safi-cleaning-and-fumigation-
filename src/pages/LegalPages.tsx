@@ -59,7 +59,12 @@ export function PrivacyPolicyPage() {
         <p className="mt-3">
           This website is for {SITE_CONFIG.brandName}, operated by {SITE_CONFIG.legalName} in{' '}
           {SITE_CONFIG.country}. For privacy enquiries, email{' '}
-          <a href={`mailto:${SITE_CONFIG.privacyEmail}`} className="font-medium text-[#0F5257] underline">
+          <a
+            href={SITE_CONFIG.emailComposeHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-[#0F5257] underline"
+          >
             {SITE_CONFIG.privacyEmail}
           </a>
           .
@@ -99,7 +104,12 @@ export function PrivacyPolicyPage() {
         <h2 className="font-display text-2xl font-medium text-[#111E22]">5. Your privacy rights</h2>
         <p className="mt-3">
           For questions about an enquiry you have sent to Kinga Safi, contact us at{' '}
-          <a href={`mailto:${SITE_CONFIG.privacyEmail}`} className="font-medium text-[#0F5257] underline">
+          <a
+            href={SITE_CONFIG.emailComposeHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-[#0F5257] underline"
+          >
             {SITE_CONFIG.privacyEmail}
           </a>
           .
@@ -248,7 +258,12 @@ export function AccessibilityPage() {
             {SITE_CONFIG.phoneDisplay}
           </a>{' '}
           or email{' '}
-          <a href={`mailto:${SITE_CONFIG.accessibilityEmail}`} className="font-medium text-[#0F5257] underline">
+          <a
+            href={SITE_CONFIG.emailComposeHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-[#0F5257] underline"
+          >
             {SITE_CONFIG.accessibilityEmail}
           </a>
           .

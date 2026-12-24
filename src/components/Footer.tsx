@@ -42,7 +42,9 @@ export function Footer() {
               </p>
               <p>
                 <a
-                  href={`mailto:${SITE_CONFIG.email}`}
+                  href={SITE_CONFIG.emailComposeHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="transition-colors hover:text-[#0F5257]"
                 >
                   {SITE_CONFIG.email}

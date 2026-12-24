@@ -82,7 +82,9 @@ export function ContactPage() {
                   <div>
                     <p className="text-xs font-medium text-[#5C6B73]">Email</p>
                     <a
-                      href={`mailto:${SITE_CONFIG.email}`}
+                      href={SITE_CONFIG.emailComposeHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="mt-1 inline-block break-all font-semibold text-[#111E22] hover:text-[#0F5257]"
                     >
                       {SITE_CONFIG.email}

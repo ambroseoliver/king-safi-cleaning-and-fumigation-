@@ -12,6 +12,8 @@ import commercialCleaning from '../assets/images/services/commercial-cleaning.jp
 import fumigation from '../assets/images/services/fumigation.jpg';
 import pestControl from '../assets/images/services/pest-control.jpg';
 
+const COMPANY_EMAIL = 'kingasafiserviceslimited@gmail.com';
+
 export const SITE_CONFIG = {
   brandName: 'Kinga Safi Cleaning and Fumigation',
   shortBrandName: 'Kinga Safi',
@@ -20,9 +22,10 @@ export const SITE_CONFIG = {
   phoneDisplay: '0736 655 462',
   phoneHref: 'tel:+254736655462',
   whatsappHref: 'https://wa.me/254736655462',
-  email: 'ingasafiserviceslimited@gmail.com',
-  privacyEmail: 'ingasafiserviceslimited@gmail.com',
-  accessibilityEmail: 'ingasafiserviceslimited@gmail.com',
+  email: COMPANY_EMAIL,
+  emailComposeHref: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(COMPANY_EMAIL)}`,
+  privacyEmail: COMPANY_EMAIL,
+  accessibilityEmail: COMPANY_EMAIL,
   country: 'Kenya',
   currency: 'KSh',
   serviceAreas: ['Kenya'],
