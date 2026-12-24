@@ -1,5 +1,4 @@
-import { ArrowRight, Check, Mail, Pause, Phone, Play } from 'lucide-react';
-import { useRef, useState } from 'react';
+import { ArrowRight, Check, Mail, Phone } from 'lucide-react';
 import { WhatsAppIcon } from '../components/WhatsAppIcon';
 import { CLEANING_SERVICES } from '../data/services';
 import { SITE_CONFIG } from '../data/siteConfig';
@@ -29,21 +28,6 @@ const ENQUIRY_STEPS = [
 
 export function HomePage() {
   const featuredServices = CLEANING_SERVICES;
-  const videoRef = useRef<HTMLVideoElement>(null);
-  const [isVideoPlaying, setIsVideoPlaying] = useState(true);
-
-  const toggleVideo = async () => {
-    const video = videoRef.current;
-    if (!video) return;
-
-    if (video.paused) {
-      await video.play();
-      setIsVideoPlaying(true);
-    } else {
-      video.pause();
-      setIsVideoPlaying(false);
-    }
-  };
 
   return (
     <>
@@ -106,7 +90,6 @@ export function HomePage() {
             </div>
             <div className="relative aspect-[16/11] overflow-hidden rounded-[28px] border border-white/80 bg-[#DDE7E6] shadow-[0_24px_60px_-30px_rgba(17,30,34,0.45)] sm:aspect-[16/10]">
               <video
-                ref={videoRef}
                 autoPlay
                 muted
                 loop
@@ -114,24 +97,10 @@ export function HomePage() {
                 poster={heroPoster}
                 className="h-full w-full object-cover"
                 aria-label="Kinga Safi cleaning and fumigation brand video"
-                onPlay={() => setIsVideoPlaying(true)}
-                onPause={() => setIsVideoPlaying(false)}
               >
                 <source src={landingVideo} type="video/mp4" />
               </video>
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#111E22]/35 via-transparent to-transparent" />
-              <button
-                type="button"
-                onClick={toggleVideo}
-                aria-label={isVideoPlaying ? 'Pause hero video' : 'Play hero video'}
-                className="absolute bottom-4 right-4 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/60 bg-[#111E22]/85 text-white backdrop-blur-sm transition-colors hover:bg-[#0F5257]"
-              >
-                {isVideoPlaying ? (
-                  <Pause className="h-4 w-4" aria-hidden="true" />
-                ) : (
-                  <Play className="h-4 w-4" aria-hidden="true" />
-                )}
-              </button>
             </div>
           </div>
         </div>
