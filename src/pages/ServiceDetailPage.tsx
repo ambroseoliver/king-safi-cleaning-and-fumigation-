@@ -88,7 +88,7 @@ export function ServiceDetailPage({ service }: { service: CleaningService }) {
               <div className="mt-7 flex flex-wrap items-center gap-4">
                 <Link
                   to={`/pricing?service=${service.slug}#quote-form`}
-                  className="inline-flex min-h-[46px] items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-[#0F5257] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#0B3E42]"
+                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg bg-[#0F5257] px-4 py-3 text-center text-sm font-semibold text-white transition-colors hover:bg-[#0B3E42] sm:w-auto sm:px-6"
                 >
                   Request a quote for {service.shortTitle}
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />

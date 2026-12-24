@@ -60,7 +60,7 @@ export function Header() {
         </Link>
 
         {/* Zone 2: 5 concise single-line nav links */}
-        <nav aria-label="Primary navigation" className="hidden items-center gap-7 md:flex">
+        <nav aria-label="Primary navigation" className="hidden items-center gap-7 lg:flex">
           {NAV_LINKS.map((link) => {
             const active = isActive(link.to);
             return (
@@ -84,7 +84,7 @@ export function Header() {
         <div className="flex shrink-0 items-center gap-3">
           <Link
             to="/pricing#quote-form"
-            className="hidden min-h-[40px] shrink-0 items-center justify-center whitespace-nowrap rounded-lg bg-[#0F5257] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#0B3E42] md:inline-flex"
+            className="hidden min-h-[40px] shrink-0 items-center justify-center whitespace-nowrap rounded-lg bg-[#0F5257] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#0B3E42] lg:inline-flex"
           >
             Request a Quote
           </Link>
@@ -94,7 +94,7 @@ export function Header() {
             aria-controls="mobile-navigation"
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[#DCE2E0] text-[#111E22] transition-colors hover:bg-[#F1F4F3] md:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[#DCE2E0] text-[#111E22] transition-colors hover:bg-[#F1F4F3] lg:hidden"
           >
             {mobileOpen ? <X className="h-5 w-5" aria-hidden="true" /> : <Menu className="h-5 w-5" aria-hidden="true" />}
           </button>
@@ -106,7 +106,7 @@ export function Header() {
         <nav
           id="mobile-navigation"
           aria-label="Mobile navigation"
-          className="border-t border-[#DCE2E0] bg-white px-6 py-6 md:hidden"
+          className="border-t border-[#DCE2E0] bg-white px-6 py-6 lg:hidden"
         >
           <ul className="space-y-1">
             {NAV_LINKS.map((link) => {
