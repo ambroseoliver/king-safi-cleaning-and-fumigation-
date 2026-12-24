@@ -37,7 +37,7 @@ export const FAQ_ITEMS: FAQItem[] = [
     id: 'faq-services',
     category: 'Services',
     question: 'What services can I enquire about?',
-    answer: 'Residential, office, commercial, deep and post-construction cleaning, carpet cleaning and fumigation. Contact us to confirm the service scope and availability.',
+    answer: 'Residential cleaning, office cleaning, post-construction cleaning, commercial cleaning, fumigation and pest control. Contact us to confirm the service scope and availability.',
   },
   {
     id: 'faq-scope',

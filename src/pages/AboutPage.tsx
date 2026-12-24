@@ -92,10 +92,9 @@ export function AboutPage() {
               {[
                 'Residential cleaning',
                 'Office and commercial cleaning',
-                'Deep cleaning',
                 'Post-construction cleaning',
-                'Carpet cleaning',
                 'Fumigation',
+                'Pest control',
               ].map((service) => (
                 <div
                   key={service}

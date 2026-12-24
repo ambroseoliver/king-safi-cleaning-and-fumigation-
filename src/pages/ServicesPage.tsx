@@ -31,7 +31,7 @@ export function ServicesPage() {
     <>
       <PageMeta
         title="Cleaning & Fumigation Services | Kinga Safi Kenya"
-        description="Explore residential, office, commercial, deep and post-construction cleaning, carpet cleaning and fumigation services from Kinga Safi in Kenya."
+        description="Explore residential, office, post-construction and commercial cleaning, fumigation and pest-control services from Kinga Safi in Kenya."
         structuredData={buildBreadcrumbSchema(window.location.origin, breadcrumbs)}
       />
 
@@ -123,7 +123,7 @@ export function ServicesPage() {
 
       <FinalCTA
         heading="Need a combined package or custom schedule?"
-        description="Tell us which rooms or services you would like to pair—such as deep cleaning plus interior windows—and we will build a single itemised estimate."
+        description="Tell us which rooms or services you would like to combine, and we will help plan a clear, itemised estimate."
       />
     </>
   );

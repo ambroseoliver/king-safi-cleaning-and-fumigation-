@@ -20,10 +20,9 @@ const ALLOWED_SERVICE_SLUGS = new Set([
   'residential-cleaning',
   'commercial-cleaning',
   'office-cleaning',
-  'deep-cleaning',
   'post-construction-cleaning',
-  'carpet-upholstery-cleaning',
   'fumigation',
+  'pest-control',
 ]);
 
 const ALLOWED_FREQUENCIES = new Set(['one-time', 'weekly', 'bi-weekly', 'monthly']);
@@ -44,14 +43,12 @@ const SITEMAP_PATHS = [
   '/services/residential-cleaning',
   '/services/commercial-cleaning',
   '/services/office-cleaning',
-  '/services/deep-cleaning',
   '/services/post-construction-cleaning',
-  '/services/carpet-upholstery-cleaning',
   '/services/fumigation',
+  '/services/pest-control',
   '/pricing',
   '/contact',
   '/blog',
-  '/blog/room-by-room-deep-cleaning-checklist',
   '/blog/preparing-your-home-for-a-move-out-clean',
   '/blog/office-cleaning-schedule-by-team-size',
   '/blog/fragrance-free-cleaning-guide',

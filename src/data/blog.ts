@@ -19,20 +19,20 @@ export interface BlogArticle {
 
 export const BLOG_ARTICLES: BlogArticle[] = [
   {
-    slug: 'room-by-room-deep-cleaning-checklist',
-    title: 'A practical room-by-room deep cleaning checklist',
+    slug: 'room-by-room-residential-cleaning-checklist',
+    title: 'A practical room-by-room home cleaning checklist',
     excerpt: 'A realistic order of operations for refreshing kitchens, bathrooms, woodwork, and living areas without cleaning the same surface twice.',
     category: 'Guides',
     readTime: '6 min read',
     author: SITE_CONFIG.brandName,
     image: SITE_CONFIG.images.deepKitchen,
-    imageAlt: 'Spotless stone countertop with folded white cloths prepared for methodical deep cleaning',
-    relatedServiceSlug: 'deep-cleaning',
+    imageAlt: 'Spotless stone countertop with folded white cloths prepared for methodical residential cleaning',
+    relatedServiceSlug: 'residential-cleaning',
     sections: [
       {
         heading: 'Always work top to bottom, dry to wet',
         paragraphs: [
-          'The single most common mistake in deep cleaning is mopping or polishing counters before tackling high dust. Starting dry at ceiling height lets loose lint and cobwebs fall onto floors that have not been vacuumed yet—saving substantial rework.',
+          'The single most common mistake in residential cleaning is mopping or polishing counters before tackling high dust. Starting dry at ceiling height lets loose lint and cobwebs fall onto floors that have not been vacuumed yet—saving substantial rework.',
           'Keep two cloths on hand for each room: one slightly damp for lifting fine dust without scattering it, and one dry microfibre for buffing glass, steel, and sealed stone.',
         ],
       },

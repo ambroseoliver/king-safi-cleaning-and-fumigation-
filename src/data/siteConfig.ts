@@ -5,6 +5,12 @@ import deepKitchen from '../assets/images/service_deep_kitchen_1797872238226.jpg
 import carpetUpholstery from '../assets/images/service_carpet_upholstery_1797872238636.jpg';
 import windowLight from '../assets/images/service_window_light_1797872239501.jpg';
 import teamProfessionals from '../assets/images/team_cleaning_professionals_1797872239492.jpg';
+import residentialCleaning from '../assets/images/services/residential-cleaning.jpg';
+import officeCleaning from '../assets/images/services/office-cleaning.jpg';
+import postConstructionCleaning from '../assets/images/services/post-construction-cleaning.jpg';
+import commercialCleaning from '../assets/images/services/commercial-cleaning.jpg';
+import fumigation from '../assets/images/services/fumigation.jpg';
+import pestControl from '../assets/images/services/pest-control.jpg';
 
 export const SITE_CONFIG = {
   brandName: 'Kinga Safi Cleaning and Fumigation',
@@ -50,6 +56,12 @@ export const SITE_CONFIG = {
     carpetUpholstery,
     windowLight,
     teamProfessionals,
+    residentialCleaning,
+    officeCleaning,
+    postConstructionCleaning,
+    commercialCleaning,
+    fumigation,
+    pestControl,
   },
 };
 
