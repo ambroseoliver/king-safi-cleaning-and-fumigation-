@@ -18,7 +18,7 @@ export function ContactPage() {
     event.preventDefault();
     const formData = new FormData(event.currentTarget);
     const enquiry = [
-      'Hello King Safi, I have an enquiry.',
+      'Hello Kinga Safi, I have an enquiry.',
       `Name: ${formData.get('name')}`,
       `Phone: ${formData.get('phone') || 'Not provided'}`,
       `Email: ${formData.get('email')}`,
@@ -37,8 +37,8 @@ export function ContactPage() {
   return (
     <>
       <PageMeta
-        title="Contact King Safi | Cleaning and Fumigation in Kenya"
-        description="Contact King Safi Cleaning and Fumigation by phone, email or WhatsApp. Serving residential, commercial and institutional customers in Kenya."
+        title="Contact Kinga Safi | Cleaning and Fumigation in Kenya"
+        description="Contact Kinga Safi Cleaning and Fumigation by phone, email or WhatsApp. Serving residential, commercial and institutional customers in Kenya."
         structuredData={buildBreadcrumbSchema(window.location.origin, breadcrumbs)}
       />
 
@@ -48,7 +48,7 @@ export function ContactPage() {
           <div className="max-w-3xl">
             <p className="text-sm font-semibold text-[#0F5257]">Get in touch</p>
             <h1 className="font-display mt-3 text-[clamp(2.2rem,3.8vw,3.3rem)] font-medium leading-[1.1] tracking-tight text-[#111E22]">
-              Speak with King Safi.
+              Speak with Kinga Safi.
             </h1>
             <p className="mt-5 text-base leading-relaxed text-[#334147]">
               Contact us about cleaning or fumigation for your home, business or institution. Let us
@@ -98,7 +98,7 @@ export function ContactPage() {
                       rel="noopener noreferrer"
                       className="mt-1 inline-block font-semibold text-[#0F5257] hover:underline"
                     >
-                      Message King Safi
+                      Message Kinga Safi
                     </a>
                   </div>
                 </div>

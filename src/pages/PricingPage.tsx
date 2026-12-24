@@ -28,7 +28,7 @@ export function PricingPage() {
     event.preventDefault();
     const formData = new FormData(event.currentTarget);
     const enquiry = [
-      `Hello King Safi, I would like to request a cleaning or fumigation quote.`,
+      `Hello Kinga Safi, I would like to request a cleaning or fumigation quote.`,
       `Name: ${formData.get('name')}`,
       `Phone: ${formData.get('phone')}`,
       `Email: ${formData.get('email') || 'Not provided'}`,
@@ -51,8 +51,8 @@ export function PricingPage() {
   return (
     <>
       <PageMeta
-        title="Request a Cleaning or Fumigation Quote | King Safi Kenya"
-        description="Request a quote from King Safi Cleaning and Fumigation. Share your service, property and location details and enquire in Kenyan Shillings."
+        title="Request a Cleaning or Fumigation Quote | Kinga Safi Kenya"
+        description="Request a quote from Kinga Safi Cleaning and Fumigation. Share your service, property and location details and enquire in Kenyan Shillings."
         structuredData={buildBreadcrumbSchema(window.location.origin, breadcrumbs)}
       />
 
@@ -83,7 +83,7 @@ export function PricingPage() {
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#5C6B73]">
                 We do not display unconfirmed prices or automatic estimates. Your details will be
-                placed in a WhatsApp message addressed to King Safi; review and send it there to
+                placed in a WhatsApp message addressed to Kinga Safi; review and send it there to
                 complete your enquiry.
               </p>
               <div className="mt-6 space-y-3 border-t border-[#DCE2E0] pt-5">

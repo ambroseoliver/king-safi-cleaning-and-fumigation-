@@ -11,7 +11,7 @@ const VALUES = [
   },
   {
     title: 'Reliable communication',
-    detail: 'Direct ways to contact King Safi by telephone, email or WhatsApp.',
+    detail: 'Direct ways to contact Kinga Safi by telephone, email or WhatsApp.',
   },
   {
     title: 'Careful attention',
@@ -26,14 +26,14 @@ const VALUES = [
 export function AboutPage() {
   const breadcrumbs = [
     { label: 'Home', to: '/' },
-    { label: 'About King Safi', to: '/about' },
+    { label: 'About Kinga Safi', to: '/about' },
   ];
 
   return (
     <>
       <PageMeta
-        title="About King Safi Cleaning and Fumigation | Kenya"
-        description="Learn about King Safi Cleaning and Fumigation, a Kenyan provider of residential, commercial and institutional cleaning and fumigation services."
+        title="About Kinga Safi Cleaning and Fumigation | Kenya"
+        description="Learn about Kinga Safi Cleaning and Fumigation, a Kenyan provider of residential, commercial and institutional cleaning and fumigation services."
         structuredData={buildBreadcrumbSchema(window.location.origin, breadcrumbs)}
       />
 
@@ -42,12 +42,12 @@ export function AboutPage() {
           <Breadcrumbs items={breadcrumbs} />
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-6">
-              <p className="text-sm font-semibold text-[#0F5257]">About King Safi</p>
+              <p className="text-sm font-semibold text-[#0F5257]">About Kinga Safi</p>
               <h1 className="font-display mt-3 text-[clamp(2.2rem,3.8vw,3.3rem)] font-medium leading-[1.1] tracking-tight text-[#111E22]">
                 Professional cleaning and fumigation for Kenyan spaces.
               </h1>
               <p className="mt-5 text-base leading-relaxed text-[#334147]">
-                King Safi Cleaning and Fumigation is the customer-facing name of King Safi Services
+                Kinga Safi Cleaning and Fumigation is the customer-facing name of Kinga Safi Services
                 Limited. We provide a point of contact for residential, commercial and institutional
                 cleaning and fumigation enquiries in Kenya.
               </p>
@@ -59,14 +59,14 @@ export function AboutPage() {
                 to="/contact"
                 className="mt-7 inline-flex min-h-11 items-center gap-2 rounded-lg bg-[#0F5257] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#0B3E42]"
               >
-                Contact King Safi <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                Contact Kinga Safi <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
             <div className="lg:col-span-6">
               <div className="overflow-hidden rounded-2xl border border-[#DCE2E0] bg-white p-3">
                 <img
                   src={SITE_CONFIG.images.logo}
-                  alt="Official King Safi Cleaning and Fumigation logo"
+                  alt="Official Kinga Safi Cleaning and Fumigation logo"
                   className="mx-auto h-auto max-h-[440px] w-full rounded-xl object-contain"
                 />
               </div>

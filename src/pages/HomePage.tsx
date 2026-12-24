@@ -29,8 +29,8 @@ export function HomePage() {
   return (
     <>
       <PageMeta
-        title="King Safi Cleaning and Fumigation | Kenya"
-        description="Cleaning and fumigation enquiries for Kenyan homes, offices, businesses and institutions. Contact King Safi for a quote in KSh."
+        title="Kinga Safi Cleaning and Fumigation | Kenya"
+        description="Cleaning and fumigation enquiries for Kenyan homes, offices, businesses and institutions. Contact Kinga Safi for a quote in KSh."
       />
 
       <section className="border-b border-[#DCE2E0] bg-white">
@@ -39,7 +39,7 @@ export function HomePage() {
             <div className="mb-6 flex items-center gap-3">
               <img
                 src={SITE_CONFIG.images.logo}
-                alt="King Safi Cleaning and Fumigation — Protecting Your Space, Perfecting Your Clean"
+                alt="Kinga Safi Cleaning and Fumigation — Protecting Your Space, Perfecting Your Clean"
                 className="h-[82px] w-[118px] rounded-lg object-cover sm:h-[96px] sm:w-[138px]"
               />
               <p className="max-w-[200px] text-sm font-medium leading-relaxed text-[#0F5257]">
@@ -50,7 +50,7 @@ export function HomePage() {
               A cleaner space. Care you can count on.
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-[#334147]">
-              King Safi Cleaning and Fumigation serves residential, commercial and institutional
+              Kinga Safi Cleaning and Fumigation serves residential, commercial and institutional
               customers. Tell us what you need, and we will discuss the scope and a quote in KSh.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -84,7 +84,7 @@ export function HomePage() {
                 className="inline-flex items-center gap-2 font-medium hover:text-[#0F5257]"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />
-                Email King Safi
+                Email Kinga Safi
               </a>
             </div>
           </div>
@@ -101,7 +101,7 @@ export function HomePage() {
                 <p className="font-display text-2xl font-medium text-white sm:text-3xl">
                   Protecting Your Space, Perfecting Your Clean
                 </p>
-                <p className="mt-2 text-sm text-white/90">King Safi Services Limited · Kenya</p>
+                <p className="mt-2 text-sm text-white/90">Kinga Safi Services Limited · Kenya</p>
               </div>
             </div>
           </div>
@@ -212,7 +212,7 @@ export function HomePage() {
               A local enquiry for your home, business or institution
             </h2>
             <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-[#5C6B73]">
-              King Safi Cleaning and Fumigation operates in Kenya. Share your town or area when you
+              Kinga Safi Cleaning and Fumigation operates in Kenya. Share your town or area when you
               get in touch so we can confirm whether your location is covered.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
@@ -233,7 +233,7 @@ export function HomePage() {
             </div>
           </div>
           <div className="rounded-2xl bg-[#111E22] p-7 text-white sm:p-9">
-            <p className="text-sm font-semibold text-[#D3B25E]">King Safi Services Limited</p>
+            <p className="text-sm font-semibold text-[#D3B25E]">Kinga Safi Services Limited</p>
             <h3 className="font-display mt-3 text-2xl font-medium leading-snug sm:text-3xl">
               Ready to discuss your cleaning or fumigation needs?
             </h3>
@@ -258,7 +258,7 @@ export function HomePage() {
         description="Get in touch to discuss the service you need and a quote in KSh."
         primaryLabel="Request a quote"
         primaryTo="/pricing"
-        secondaryLabel="Contact King Safi"
+        secondaryLabel="Contact Kinga Safi"
         secondaryTo="/contact"
       />
     </>

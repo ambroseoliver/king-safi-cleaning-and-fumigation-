@@ -7,9 +7,9 @@ import windowLight from '../assets/images/service_window_light_1797872239501.jpg
 import teamProfessionals from '../assets/images/team_cleaning_professionals_1797872239492.jpg';
 
 export const SITE_CONFIG = {
-  brandName: 'King Safi Cleaning and Fumigation',
-  shortBrandName: 'King Safi',
-  legalName: 'King Safi Services Limited',
+  brandName: 'Kinga Safi Cleaning and Fumigation',
+  shortBrandName: 'Kinga Safi',
+  legalName: 'Kinga Safi Services Limited',
   tagline: 'Protecting Your Space, Perfecting Your Clean',
   phoneDisplay: '0736 655 462',
   phoneHref: 'tel:+254736655462',

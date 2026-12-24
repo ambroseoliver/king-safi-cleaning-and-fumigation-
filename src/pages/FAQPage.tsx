@@ -41,8 +41,8 @@ export function FAQPage() {
   return (
     <>
       <PageMeta
-        title="Frequently Asked Questions | King Safi Kenya"
-        description="Answers about King Safi cleaning and fumigation services, quote requests, KSh pricing and service areas in Kenya."
+        title="Frequently Asked Questions | Kinga Safi Kenya"
+        description="Answers about Kinga Safi cleaning and fumigation services, quote requests, KSh pricing and service areas in Kenya."
         structuredData={[buildBreadcrumbSchema(window.location.origin, breadcrumbs), faqSchema]}
       />
 
@@ -125,7 +125,7 @@ export function FAQPage() {
 
       <FinalCTA
         heading="Still have a specific question?"
-        description="Contact King Safi by phone, email or WhatsApp. Share your location and requirements so we can assist."
+        description="Contact Kinga Safi by phone, email or WhatsApp. Share your location and requirements so we can assist."
         primaryLabel="Contact Us"
         primaryTo="/contact"
         secondaryLabel="Request a quote"

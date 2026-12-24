@@ -19,7 +19,7 @@ export const FAQ_ITEMS: FAQItem[] = [
     id: 'faq-quote',
     category: 'Booking & Pricing',
     question: 'How do I request a quote?',
-    answer: 'Use the quote form to prepare a WhatsApp message with your service, property and location details. Review and send it in WhatsApp, or contact King Safi by phone or email.',
+    answer: 'Use the quote form to prepare a WhatsApp message with your service, property and location details. Review and send it in WhatsApp, or contact Kinga Safi by phone or email.',
   },
   {
     id: 'faq-price',
@@ -31,7 +31,7 @@ export const FAQ_ITEMS: FAQItem[] = [
     id: 'faq-location',
     category: 'Booking & Pricing',
     question: 'Which areas in Kenya do you serve?',
-    answer: 'King Safi operates in Kenya. Share your town or area when you enquire so we can confirm service availability for your location.',
+    answer: 'Kinga Safi operates in Kenya. Share your town or area when you enquire so we can confirm service availability for your location.',
   },
   {
     id: 'faq-services',
@@ -49,13 +49,13 @@ export const FAQ_ITEMS: FAQItem[] = [
     id: 'faq-confirm',
     category: 'Booking & Pricing',
     question: 'When is a booking confirmed?',
-    answer: 'Contact King Safi to discuss availability, service scope and price. Confirm these details directly before making a booking.',
+    answer: 'Contact Kinga Safi to discuss availability, service scope and price. Confirm these details directly before making a booking.',
   },
   {
     id: 'faq-prepare',
     category: 'Fumigation',
     question: 'How should I prepare for fumigation?',
-    answer: 'Preparation and re-entry requirements depend on the proposed service. Ask King Safi for instructions specific to your situation before treatment. Do not rely on general guidance.',
+    answer: 'Preparation and re-entry requirements depend on the proposed service. Ask Kinga Safi for instructions specific to your situation before treatment. Do not rely on general guidance.',
   },
   {
     id: 'faq-products',
@@ -67,12 +67,12 @@ export const FAQ_ITEMS: FAQItem[] = [
     id: 'faq-whatsapp',
     category: 'Contact',
     question: 'Does submitting a website form send my enquiry automatically?',
-    answer: 'The form opens a pre-filled WhatsApp message addressed to King Safi. Review the message and tap Send in WhatsApp to submit your enquiry.',
+    answer: 'The form opens a pre-filled WhatsApp message addressed to Kinga Safi. Review the message and tap Send in WhatsApp to submit your enquiry.',
   },
   {
     id: 'faq-phone',
     category: 'Contact',
-    question: 'How else can I contact King Safi?',
+    question: 'How else can I contact Kinga Safi?',
     answer: 'Call 0736 655 462 or email ingasafiserviceslimited@gmail.com. You can also use the WhatsApp link on the website.',
   },
 ];

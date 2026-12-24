@@ -102,11 +102,11 @@ function AppShell() {
         href={SITE_CONFIG.whatsappHref}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Enquire with King Safi on WhatsApp"
+        aria-label="Enquire with Kinga Safi on WhatsApp"
         className="fixed bottom-5 left-5 z-30 inline-flex min-h-12 items-center gap-2 rounded-full bg-[#0F5257] px-4 py-3 text-sm font-semibold text-white shadow-lg transition-colors hover:bg-[#0B3E42]"
       >
         <MessageCircle className="h-5 w-5" aria-hidden="true" />
-        <span className="hidden sm:inline">WhatsApp King Safi</span>
+        <span className="hidden sm:inline">WhatsApp Kinga Safi</span>
       </a>
       <BackToTopButton />
       <CookieBanner />

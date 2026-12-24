@@ -81,7 +81,7 @@ export function PrivacyPolicyPage() {
         <p className="mt-3">
           If you send an enquiry by WhatsApp or email, the details you provide may be used to
           respond to that enquiry and discuss a requested service. Contact us if you have a
-          question about information you have shared with King Safi.
+          question about information you have shared with Kinga Safi.
         </p>
       </section>
 
@@ -90,7 +90,7 @@ export function PrivacyPolicyPage() {
         <p className="mt-3">
           The website does not submit form details to its server. If you choose to send a message
           through WhatsApp or email, that service will process it under its own terms and privacy
-          practices. Contact King Safi for information about handling of enquiries received by the
+          practices. Contact Kinga Safi for information about handling of enquiries received by the
           business.
         </p>
       </section>
@@ -98,7 +98,7 @@ export function PrivacyPolicyPage() {
       <section>
         <h2 className="font-display text-2xl font-medium text-[#111E22]">5. Your privacy rights</h2>
         <p className="mt-3">
-          For questions about an enquiry you have sent to King Safi, contact us at{' '}
+          For questions about an enquiry you have sent to Kinga Safi, contact us at{' '}
           <a href={`mailto:${SITE_CONFIG.privacyEmail}`} className="font-medium text-[#0F5257] underline">
             {SITE_CONFIG.privacyEmail}
           </a>
@@ -173,7 +173,7 @@ export function TermsPage() {
         <h2 className="font-display text-2xl font-medium text-[#111E22]">1. Estimates &amp; confirmed bookings</h2>
         <p className="mt-3">
           Prices are not published on this website. Confirm the proposed service scope, price in
-          KSh, timing and any booking terms directly with King Safi before proceeding.
+          KSh, timing and any booking terms directly with Kinga Safi before proceeding.
         </p>
       </section>
 
@@ -188,7 +188,7 @@ export function TermsPage() {
       <section>
         <h2 className="font-display text-2xl font-medium text-[#111E22]">3. Property access &amp; utilities</h2>
         <p className="mt-3">
-          Discuss property access and any site-specific requirements with King Safi before your
+          Discuss property access and any site-specific requirements with Kinga Safi before your
           appointment. For fumigation, request service-specific preparation and re-entry
           instructions before treatment.
         </p>
@@ -197,7 +197,7 @@ export function TermsPage() {
       <section>
         <h2 className="font-display text-2xl font-medium text-[#111E22]">4. Service concerns</h2>
         <p className="mt-3">
-          Contact King Safi if you have a concern about an agreed service. Any follow-up or remedy
+          Contact Kinga Safi if you have a concern about an agreed service. Any follow-up or remedy
           will be discussed directly.
         </p>
       </section>

@@ -148,7 +148,7 @@ export function ServiceDetailPage({ service }: { service: CleaningService }) {
             </h2>
             <p className="mt-2 text-sm text-[#5C6B73]">
               These are useful details to discuss when you enquire. Confirm the final task list with
-              King Safi before booking.
+              Kinga Safi before booking.
             </p>
             <ul className="mt-7 space-y-4">
               {service.includedTasks.map((task) => (

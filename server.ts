@@ -513,7 +513,7 @@ export class ErrorOverlay extends HTMLElement {}
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`King Safi website running on http://localhost:${PORT} (${isProduction ? 'production' : 'development'})`);
+    console.log(`Kinga Safi website running on http://localhost:${PORT} (${isProduction ? 'production' : 'development'})`);
   });
 }
 

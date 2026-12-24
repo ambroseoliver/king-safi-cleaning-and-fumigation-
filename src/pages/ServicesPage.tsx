@@ -30,8 +30,8 @@ export function ServicesPage() {
   return (
     <>
       <PageMeta
-        title="Cleaning & Fumigation Services | King Safi Kenya"
-        description="Explore residential, office, commercial, deep and post-construction cleaning, carpet cleaning and fumigation services from King Safi in Kenya."
+        title="Cleaning & Fumigation Services | Kinga Safi Kenya"
+        description="Explore residential, office, commercial, deep and post-construction cleaning, carpet cleaning and fumigation services from Kinga Safi in Kenya."
         structuredData={buildBreadcrumbSchema(window.location.origin, breadcrumbs)}
       />
 
