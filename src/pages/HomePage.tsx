@@ -1,9 +1,12 @@
-import { ArrowRight, Check, Mail, MessageCircle, Phone } from 'lucide-react';
+import { ArrowRight, Check, Mail, MessageCircle, Pause, Phone, Play } from 'lucide-react';
+import { useRef, useState } from 'react';
 import { CLEANING_SERVICES } from '../data/services';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { Link } from '../lib/router';
 import { PageMeta } from '../lib/seo';
 import { FinalCTA, SafeImage } from '../components/UI';
+import landingVideo from '../assets/video/kinga-safi-landing.mp4';
+import heroPoster from '../assets/video/hero-poster.jpg';
 
 const ENQUIRY_STEPS = [
   {
@@ -25,6 +28,21 @@ const ENQUIRY_STEPS = [
 
 export function HomePage() {
   const featuredServices = CLEANING_SERVICES;
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [isVideoPlaying, setIsVideoPlaying] = useState(true);
+
+  const toggleVideo = async () => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    if (video.paused) {
+      await video.play();
+      setIsVideoPlaying(true);
+    } else {
+      video.pause();
+      setIsVideoPlaying(false);
+    }
+  };
 
   return (
     <>
@@ -33,18 +51,11 @@ export function HomePage() {
         description="Cleaning and fumigation enquiries for Kenyan homes, offices, businesses and institutions. Contact Kinga Safi for a quote in KSh."
       />
 
-      <section className="border-b border-[#DCE2E0] bg-white">
-        <div className="mx-auto grid max-w-[1200px] items-center gap-10 px-6 py-12 sm:px-8 sm:py-16 lg:grid-cols-12 lg:gap-12 lg:py-20">
+      <section className="overflow-hidden border-b border-[#DCE2E0] bg-[#F9FAFB]">
+        <div className="relative mx-auto grid max-w-[1200px] items-center gap-10 px-6 py-12 sm:px-8 sm:py-16 lg:grid-cols-12 lg:gap-12 lg:py-20">
+          <div className="pointer-events-none absolute -right-20 top-4 h-72 w-72 rounded-full bg-[#DDEBEC]/60 blur-3xl" aria-hidden="true" />
           <div className="flex flex-col justify-center lg:col-span-6">
             <div className="mb-6 flex items-center gap-3">
-              <img
-                src={SITE_CONFIG.images.logo}
-                alt="Kinga Safi Cleaning and Fumigation — Protecting Your Space, Perfecting Your Clean"
-                className="h-[82px] w-[118px] rounded-lg object-cover sm:h-[96px] sm:w-[138px]"
-              />
-              <p className="max-w-[200px] text-sm font-medium leading-relaxed text-[#0F5257]">
-                Professional cleaning and fumigation services in Kenya
-              </p>
             </div>
             <h1 className="font-display text-[clamp(2.35rem,4.2vw,3.8rem)] font-medium leading-[1.08] tracking-tight text-[#111E22]">
               A cleaner space. Care you can count on.
@@ -88,21 +99,38 @@ export function HomePage() {
               </a>
             </div>
           </div>
-          <div className="lg:col-span-6">
-            <div className="relative min-h-[290px] overflow-hidden rounded-2xl border border-[#DCE2E0] bg-[#F1F4F3] sm:min-h-[400px]">
-              <SafeImage
-                src={SITE_CONFIG.images.heroLiving}
-                alt="Illustrative image of a bright, tidy living room."
-                loading="eager"
-                fetchPriority="high"
-                className="absolute inset-0 h-full w-full object-cover"
-              />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#111E22]/75 to-transparent p-6 pt-16 sm:p-8 sm:pt-20">
-                <p className="font-display text-2xl font-medium text-white sm:text-3xl">
-                  Protecting Your Space, Perfecting Your Clean
-                </p>
-                <p className="mt-2 text-sm text-white/90">Kinga Safi Services Limited · Kenya</p>
-              </div>
+          <div className="relative lg:col-span-6">
+            <div className="absolute -left-4 -top-4 z-10 hidden rounded-full border border-white/70 bg-white px-4 py-2 text-xs font-semibold text-[#0F5257] shadow-lg sm:block">
+              Careful cleaning. Clear communication.
+            </div>
+            <div className="relative aspect-[16/11] overflow-hidden rounded-[28px] border border-white/80 bg-[#DDE7E6] shadow-[0_24px_60px_-30px_rgba(17,30,34,0.45)] sm:aspect-[16/10]">
+              <video
+                ref={videoRef}
+                autoPlay
+                muted
+                loop
+                playsInline
+                poster={heroPoster}
+                className="h-full w-full object-cover"
+                aria-label="Kinga Safi cleaning and fumigation brand video"
+                onPlay={() => setIsVideoPlaying(true)}
+                onPause={() => setIsVideoPlaying(false)}
+              >
+                <source src={landingVideo} type="video/mp4" />
+              </video>
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#111E22]/35 via-transparent to-transparent" />
+              <button
+                type="button"
+                onClick={toggleVideo}
+                aria-label={isVideoPlaying ? 'Pause hero video' : 'Play hero video'}
+                className="absolute bottom-4 right-4 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/60 bg-[#111E22]/85 text-white backdrop-blur-sm transition-colors hover:bg-[#0F5257]"
+              >
+                {isVideoPlaying ? (
+                  <Pause className="h-4 w-4" aria-hidden="true" />
+                ) : (
+                  <Play className="h-4 w-4" aria-hidden="true" />
+                )}
+              </button>
             </div>
           </div>
         </div>
