@@ -1,4 +1,4 @@
-import logo from '../assets/images/king-safi-logo.jpg';
+import logo from '../assets/images/kinga-safi-emblem.jpg';
 import heroLiving from '../assets/images/hero_modern_living_1797872237840.jpg';
 import officeCommercial from '../assets/images/service_office_commercial_1797872239263.jpg';
 import deepKitchen from '../assets/images/service_deep_kitchen_1797872238226.jpg';
